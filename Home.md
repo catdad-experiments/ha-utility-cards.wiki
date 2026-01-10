@@ -21,3 +21,11 @@ This card is a button that navigates back in the browser -- acts just like click
 <img width="248" height="71" alt="image" src="https://github.com/user-attachments/assets/02c75464-206b-440b-9ef4-666f3e96b19a" />
 
 You can customize the icon and text on this card through the visual editor.
+
+## Example images using the Auto Light/Dark Mode Card
+
+While this card is meant to act as an invisible monitor and automatically switch between light and dark mode, it can also be used for manual control if you'd like:
+
+<img width="364" height="106" alt="image" src="https://github.com/user-attachments/assets/7dbd1ddf-cf30-486f-8c11-6a49fb93fcc1" />
+
+
