@@ -30,6 +30,6 @@ While this card is meant to act as an invisible monitor and automatically switch
 
 ## Example image using the Notification Card
 
-<img width="516" height="277" alt="image" src="https://github.com/user-attachments/assets/dc289576-778a-40b7-9f67-a37555a53e5e" />
+<img width="515" height="279" alt="image" src="https://github.com/user-attachments/assets/08dd64cc-c8bc-4391-b6aa-cd3d93a7010b" />
 
 
