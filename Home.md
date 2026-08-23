@@ -14,6 +14,10 @@ If this is too undefined for you, you can combine the cards more granularly, in 
 
 ![combined in two groups](https://github.com/catdad-experiments/ha-combined-card/assets/2205537/d8691dd0-e89b-4772-b024-d887670ce365)
 
+You can also use this card to give your combined stack a full color theme, which can even be based on a template string!
+
+<img width="516" height="403" alt="image" src="https://github.com/user-attachments/assets/53ac2e2e-522d-4e5a-877e-fdca5f631380" />
+
 ## Example images using Back Button Card
 
 This card is a button that navigates back in the browser -- acts just like clicking your browser's back button or swiping back on Android, except as a card on any dashboard usable on any device. You can use Home Assistant's built-in visibility settings to control when the card is rendered.
