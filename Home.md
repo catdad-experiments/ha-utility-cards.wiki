@@ -18,6 +18,8 @@ You can also use this card to give your combined stack a full color theme, which
 
 <img width="516" height="403" alt="image" src="https://github.com/user-attachments/assets/53ac2e2e-522d-4e5a-877e-fdca5f631380" />
 
+<img width="491" height="66" alt="image" src="https://github.com/user-attachments/assets/bec8ebf6-9cde-4060-a442-7d83a093f0cc" />
+
 ## Example images using Back Button Card
 
 This card is a button that navigates back in the browser -- acts just like clicking your browser's back button or swiping back on Android, except as a card on any dashboard usable on any device. You can use Home Assistant's built-in visibility settings to control when the card is rendered.
